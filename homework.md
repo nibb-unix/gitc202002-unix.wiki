@@ -1,67 +1,101 @@
-# NIBB GIトレーニングコース 2019夏 準備編
+# 宿題
 
-基礎生物学研究所 ゲノムインフォマティクス・トレーニングコース 2019夏 準備編
+受講生は、必ず以下の宿題を学んだ上で、トレーニングコースにのぞんでください。
 
-「UNIX・R・NGSの基本」
+## UNIXに関する宿題
 
-[公式HP@基生研](http://www.nibb.ac.jp/gitc/2019-2nd/)
+トレーニングコースでのほとんどの操作はUNIXのコマンドラインで行います。UNIXのコマンドラインに慣れていない受講生は、テキストの以下の部分に目を通し、基本的なコマンドは把握しておいて下さい。
 
-## 宿題
+[UNIX基礎（予習用）](https://github.com/nibb-unix/gitc201802-unix/blob/master/documents/UNIX_pre.pdf)
 
-受講生の方は以下の宿題を終わらせてトレーニングコースにのぞんで下さい。
+. 上のテキストに目を通す
 
-[[宿題|homework]] 
+. UNIXの階層型ディレクトリの構造を理解する（テキスト p8-9 に該当）
 
-## 日程
+. UNIXのコマンド入力画面で、以下のコマンドを順に実行してみましょう　（テキスト p10-11 に該当）
+ - Macをお使いの場合は「アプリケーション - ユーティリティ - ターミナル」を起動して使うこと
 
-[[program|program]] 
+ - Windowsをお使いの場合は [Windows UNIX環境構築ガイド](https://github.com/nibb-unix/gitc201802-unix/blob/master/documents/unix_env_windows.pdf) を参考のこと
 
-## UNIX 環境の構築に関する資料
++ $ は入力待ちプロンプトです。その後ろを入力して、リターンで実行します 
++ 返ってくる結果から、それぞれ何か行われているか考えてみてください
 
-PDF
+----
+$ pwd
 
-* [Mac UNIX環境構築ガイド](https://github.com/nibb-unix/gitc2017a-unixr/blob/master/documents/unix_env_osx.pdf)
-* [Windows UNIX環境構築ガイド](https://github.com/nibb-unix/gitc2017a-unixr/blob/master/documents/unix_env_windows.pdf)
+$ ls
 
-## Web links
-R
-- [R home](http://cran.r-project.org/)
-    - R本家サイト
-- [R japanese Wiki](http://www.okadajp.org/RWiki/)
-    - R日本語Wiki
-- [Try R](http://tryr.codeschool.com/levels/1/challenges/3)
-    - R自習サイト（予習におすすめ）
+$ ls -l
 
-次世代シーケンサー解析コマンド
-- [bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml)
-    - ショートリードのリファレンスデータへのマッピング
-- [samtools](http://www.htslib.org)
-    - マッピング結果ファイルの処理
-- [HTSeq](http://htseq.readthedocs.io/en/release_0.9.1/)
-    - マッピング結果を領域ごとにカウント
-- [Seqkit](https://github.com/shenwei356/seqkit)
-    - 高速 FASTA/FASTQ 操作ツール
-- [FastQC](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/)
-    - シーケンスのクオリティチェックツール
+$ cd /
 
-## 参考図書
+$ pwd
 
-自習による発展学習の参考に。
+$ cd ~
 
-- [入門UNIXシェルプログラミング](http://www.sbcr.jp/products/4797321946.html)
-    - 高度なシェルスクリプト作成を目指す方に
-- [Rによる統計解析](https://www.ohmsha.co.jp/book/9784274067570/)
-    - インストールから実際の解析まで
-- [Rの基礎とプログラミング技法](https://www.maruzen-publishing.co.jp/item/b294191.html)
-    - Rプログラミングの基礎からパッケージ作成法まで
-- [次世代シークエンサーＤＲＹ解析教本](https://gakken-mesh.jp/book/detail/9784780909203.html)
-    - Macを使った解析の基本、Mac購入から設定等の情報も
+$ pwd
 
-## よくある質問
-* [[FAQ|faq]]
+----
+ 
 
-## 正誤表
-* [[正誤表|Errata]]
 
-## アンケート
-* [受講後、アンケートにご協力ください]()
+
+
+## Rに関する宿題
+
+コースではR初心者向けの講義を行います。Rについての前提知識は不要ですが、以下の手順を実行した上で参加して下さい。その際、必要に応じて予習用テキストを参照して下さい。
+
+[R入門（予習用）](https://github.com/nibb-unix/gitc201802-unix/blob/master/documents/R_intro.pdf)
+
+. （まだの方は）あなたのマシンにRをインストールして下さい。
++ [http://www.r-project.org/](http://www.r-project.org/)にアクセスして、左のメニューからCRANを選び、日本のミラーサイトのどれか を選択してから、指示に従って自分のマシン向けのRをダウンロードして インストールします。
+
+. Rを起動し、コンソールから以下のコマンドを順に実行しなさい。
++ 返ってくる結果から、それぞれどういう処理がなされているか考えなさい。 ただし、> は R のプロンプトで、その後を入力して、リターンで実行します。
+```R
+ > 0:20
+
+ > 0:20/20
+
+ > 0:20/20*pi
+
+ > sin(0:20/20*pi)
+
+ > plot(sin(0:20/20*pi))
+
+ > plot(sin(0:20/20*pi), type="l")      （typeは小文字のエル）
+```
++ なお、場合によってプロンプトが + に変わることがあります。これは括弧の 数が合わないなどの理由でコマンドが完結していないことを示すので、追加の 「括弧とじる」を入力してコマンドを完結させるか、Escapeキーを入力して打ち切ってから入力し直して下さい。
++ 3番目のコマンドまで入力したところで、次に進んで下さい。
+
+. 履歴をたどる練習
++ このように、直前に実行したコマンドを少しずつ変更しながら再実行すること は、実際のデータ解析でもよくありますが、そういう場合はヒストリ （履歴） 編集の機能を使うのが便利です。上矢印および下矢印キーを押して コマンドの 履歴を前後にたどれることを確認しなさい。また、右矢印、 左矢印キーを使っ てコマンドを編集できることを確認しなさい。これらを 使って、4番目以降のコ マンドを入力して実行して下さい。
+
+
+## テキスト処理に関する宿題
+
+コースではテキスト処理に関するコマンドを使用します。その際に、「正規表現」というものを使います。
+この「正規表現」とは、どのようなものを指すのか、調べて下さい。
+例えば、以下は正規表現の例です。何を表しているでしょうか？
+```
+1) [ACGT][ACGT][ACGT]
+
+2) .*
+
+3) ^@
+```
+
+## 次世代シーケンスデータに関する宿題
+
+FASTQフォーマットは、次世代シーケンサーの出力するシーケンスデータとして最も広く使われているデータフォーマットです。
+
+. どのような形式のフォーマットか調べてください。
+
+. FASTQでは各リードについて主に２つの情報が記述されています。その２つの情報とは何でしょうか？
+
+### お問い合わせ
+質問は以下のメールアドレスまで。
+
+nibb-gitc@nibb.ac.jp
+
+以上

@@ -54,7 +54,7 @@ R
     - インストールから実際の解析まで
 - [Rの基礎とプログラミング技法](https://www.maruzen-publishing.co.jp/item/b294191.html)
     - Rプログラミングの基礎からパッケージ作成法まで
-- [次世代シークエンサーＤＲＹ解析教本](https://gakken-mesh.jp/book/detail/9784780909203.html)
+- [次世代シークエンサーＤＲＹ解析教本](https://gakken-mesh.jp/book/detail/9784780909838.html)
     - Macを使った解析の基本、Mac購入から設定等の情報も
 
 ## よくある質問

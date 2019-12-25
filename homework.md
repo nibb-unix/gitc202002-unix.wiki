@@ -6,13 +6,13 @@
 
 トレーニングコースでのほとんどの操作はUNIXのコマンドラインで行います。UNIXのコマンドラインに慣れていない受講生は、テキストの以下の部分に目を通し、基本的なコマンドは把握しておいて下さい。
 
-[UNIX基礎（予習用）](https://github.com/nibb-unix/gitc201802-unix/blob/master/documents/UNIX_pre.pdf)
+[UNIX基礎（予習用）](https://github.com/nibb-unix/gitc202002-unix/blob/master/documents/UNIX_pre.pdf)
 
 . 上のテキストに目を通す
 
-. UNIXの階層型ディレクトリの構造を理解する（テキスト p8-9 に該当）
+. UNIXの階層型ディレクトリの構造を理解する（テキスト p9-10 に該当）
 
-. UNIXのコマンド入力画面で、以下のコマンドを順に実行してみましょう　（テキスト p10-11 に該当）
+. UNIXのコマンド入力画面で、以下のコマンドを順に実行してみましょう　（テキスト p12-13 に該当）
  - Macをお使いの場合は「アプリケーション - ユーティリティ - ターミナル」を起動して使うこと
 
  - Windowsをお使いの場合は [Windows UNIX環境構築ガイド](https://github.com/nibb-unix/gitc202002-unix/blob/master/documents/WSL.pdf) を参考のこと

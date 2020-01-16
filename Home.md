@@ -4,7 +4,7 @@
 
 「UNIX・R・NGSの基本」
 
-[公式HP@基生研](http://www.nibb.ac.jp/gitc/2020-1st/)
+[公式HP@基生研](https://www.nibb.ac.jp/gitc/2020-1st/)
 
 ## 宿題
 

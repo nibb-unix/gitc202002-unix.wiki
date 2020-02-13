@@ -102,7 +102,7 @@ FASTQフォーマットは、次世代シーケンサーの出力するシーケ
 3. 線形モデルと分散分析の違いは何か
 これら３点について予習し、統計の基礎から線形モデルを導入する下地作り、不明な点のあぶり出しを行って本コースに臨んで下さい。
 
-次に、受講生のレベルを把握するために、以下のアンケートご協力お願いします。（テストではありません）。2/25までに回答して下さい。https://docs.google.com/forms/d/e/1FAIpQLSfhgwMt5H_pJUB3hCTdB45uPL41fZ4Auz4UY2cdZNw4gKvd7A/viewform
+受講生のレベルを把握するために、以下のアンケートご協力お願いします。(テストではありません)2/25までに回答して下さい。https://docs.google.com/forms/d/e/1FAIpQLSfhgwMt5H_pJUB3hCTdB45uPL41fZ4Auz4UY2cdZNw4gKvd7A/viewform
 
 ### お問い合わせ
 質問は以下のメールアドレスまで。

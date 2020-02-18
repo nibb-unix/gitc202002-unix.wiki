@@ -9,6 +9,5 @@
 
 
 ## 実戦演習
-[case1](https://github.com/nibb-gitc/gitc2019mar-rnaseq/wiki/case1) -- transcript-based RNA-seq (Trinity/eXpress/edgeR workflow)
-* [case2](https://github.com/nibb-gitc/gitc2019mar-rnaseq/wiki/case2) -- genome-based RNA-seq analysis (HISAT2/StringTie/edgeR workflow)
-* [case3](https://github.com/nibb-gitc/gitc2019mar-rnaseq/wiki/case3) -- transcript-based RNA-seq (Salmon/edgeR workflow) -->
+* [case1](https://github.com/nibb-unix/gitc202002-unix/wiki/case1) -- 実践演習１　RNA-Seq 解析結果の集計(1)
+* [case2](https://github.com/nibb-unix/gitc202002-unix/wiki/case2) -- 実践演習２　RNA-Seq 解析結果の集計(2)

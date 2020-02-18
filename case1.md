@@ -67,4 +67,3 @@ $ tail ecoli.count_all.tmp2
 
 結果として、以下のようなファイルができるはずである。
 ![スクリーンショット 2020-02-18 17 10 32](https://user-images.githubusercontent.com/1720098/74716307-9bfc3280-5271-11ea-9c1a-f9e5f805734b.png)
-#### 

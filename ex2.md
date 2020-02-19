@@ -22,10 +22,12 @@
 
 1. <u>＊</u> テキストでは、gene1 の発現量 ```gene1``` が性別 ```gender``` によって違いがあるという結論が t検定で得られ、また癌のステージ ```stage``` によっても違いがあるという結論が分散分析から得られた。ただし、癌のステージの中で明らかな違いがあるのは stage III のみであった（これは ```boxpot (gene1 ~ stage, cancer)``` で確認できる）。
 そこで、```gender``` の効果を考慮しつつ ```stage``` の比較を行うため、Trellis Plot の技法を使ったプロットを作成してみよう。これを行う ```lattice package``` は R に標準で含まれているが、使う際にはライブラリのロードが必要である。
-``` 
-> library(lattice)
-> bwplot(gene1 ~ stage | gender, cancer) 
-```
+
+    ``` 
+    > library(lattice)
+    > bwplot(gene1 ~ stage | gender, cancer) 
+    ```
+
 ```bwplot``` は ```boxplot``` と同様に箱ひげ図を作成するが、特定の因子によって条件付けしたプロットを作成できる。ここでは、 
 ```gender``` によってまず被験者を ```female``` と ```male``` に分けて、そのそれぞれで箱ひげ図を作成している。この結果から 
 ```stage``` の ```gene1``` の発現量への効果について、どのような結論が得られるか考察せよ。

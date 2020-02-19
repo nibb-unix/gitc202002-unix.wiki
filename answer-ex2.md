@@ -35,4 +35,9 @@
             * ```color <- c("red", "blue")```  # 色を１が赤、2 が青に設定する
             * ```plot(gene2 ~ gene1, cancer, col=color[gender])```
             * （この動作を理解するために、```color[cancer$gender]``` を実行して見よ）
-
+    1. 散布図に回帰直線を引く。まず ```lm``` で線形モデルへのあてはめを行い、結果を変数(```ex.lm```)に格納する。それを用いて```abline``` で回帰直線を引く。
+    * ```ex.lm <- lm(gene2 ~ gene1, cancer)```
+    * ```abline(ex.lm)```
+    * ```summary(ex.lm)```　回帰直線の有意性については、summary で確認する。
+出力結果の最後の行からp-value は0.3965 と有意水準より大きいので、有意ではない。
+3

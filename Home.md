@@ -65,5 +65,8 @@ R
 ## Errata
 * [[Errata|Errata]]
 
+## 演習問題
+* [[Exercise|Exercise]]
+
 ## アンケート
 * [受講後、アンケートにご協力ください](https://forms.gle/n61vnJMwiF87KsqU7)

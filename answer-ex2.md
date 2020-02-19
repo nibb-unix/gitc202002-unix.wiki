@@ -11,9 +11,12 @@
 
 3. 
     1. 男性で喫煙歴がある人のデータを抽出し、その行数を数える。A %in% B （A がB の要素のうちどれかと一致する）を使う。
+
     * ```cancer.subset <- subset(cancer, gender=="male" & smoking %in% c("former", "current"))```
-    * ```nrow(cancer.subset)```　（→62 個）
-    2. cancer.subset からgene1 の発現データを抜き出してその平均値をとる。
+    * ```nrow(cancer.subset)```  （→62 個）
+
+
+    2. ```cancer.subset``` からgene1 の発現データを抜き出してその平均値をとる。
     * ```mean(cancer.subset$gene1)``` （→11.44719）
     3. タブ区切りテキストファイルとして保存。
     * ```write.table(cancer.subset, sep="¥t", file="cancer.subset.txt")```

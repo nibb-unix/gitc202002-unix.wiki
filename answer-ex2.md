@@ -1,30 +1,30 @@
+### 復習問題２  R
+##### （基本演算編）
 1. 
     1. ```h <- women[,1] * 2.54```
     1. ```w <- women[,2] * 0.454```
     1. ```women2 <- data.frame(height=h, weight=w)```
-<br>
 
 2.
     1. ```women2[,2] / (women2[,1]/100)^2```
         * 値は 24.05638 23.65213 23.45671 ... 22.19570 22.26216 となる。
-<br>
 
-3. 
+##### (統計解析編）
+1.
     1. 男性で喫煙歴がある人のデータを抽出し、その行数を数える。A %in% B （A がB の要素のうちどれかと一致する）を使う。
 
-    * ```cancer.subset <- subset(cancer, gender=="male" & smoking %in% c("former", "current"))```
-    * ```nrow(cancer.subset)```  （→62 個）
-
+        * ```cancer.subset <- subset(cancer, gender=="male" & smoking %in% c("former", "current"))```
+        * ```nrow(cancer.subset)```  （→62 個）
 
     2. ```cancer.subset``` からgene1 の発現データを抜き出してその平均値をとる。
-    * ```mean(cancer.subset$gene1)``` （→11.44719）
+        * ```mean(cancer.subset$gene1)``` （→11.44719）
     3. タブ区切りテキストファイルとして保存。
-    * ```write.table(cancer.subset, sep="¥t", file="cancer.subset.txt")```
-<br>
+        * ```write.table(cancer.subset, sep="¥t", file="cancer.subset.txt")```
 
-4. 
-    1. gene1 とgene2 の散布図を作成し、gender によって点を色分けする。
-        * 解1)　x 軸、y 軸のデータを指定する一般的な書き方。xlab, ylab で、各軸のラベルを見やすく書き直している。
+
+1. 
+    1. ```gene1``` と ```gene2``` の散布図を作成し、```gender``` によって点を色分けする。
+        * 解1)　```x``` 軸、```y``` 軸のデータを指定する一般的な書き方。```xlab```, ```ylab``` で、各軸のラベルを見やすく書き直している。
             * ```plot(cancer$gene1, cancer$gene2, col=cancer$gender, xlab="gene1", ylab="gene2")```
         * 解2)　モデル式を使った書き方。
             * ```plot(gene2 ~ gene1, cancer, col=gender)```
@@ -40,4 +40,14 @@
     * ```abline(ex.lm)```
     * ```summary(ex.lm)```　回帰直線の有意性については、summary で確認する。
 出力結果の最後の行からp-value は0.3965 と有意水準より大きいので、有意ではない。
-3
+<br>
+
+5. gender によってデータを分割すると、stage による違いが観察されなくなった。これは、もともと観察されたstage III でのgene1 の発現量の減少は、stage III の患者がgene1の発現が低い女性に偏っているためであることを示唆している。このことは
+```subset(cancer, stage=="stage III")``` によって確認できる。
+<br>
+
+6. i,ii : cancer から5〜10 カラムを抜き出して変数expr に代入し、cor を実行する。
+> expr <- cancer[,5:10]
+> cor(expr)
+(c) 相関係数の絶対値が0.5 以上であるかどうかは、以下のコマンドで調べられる。
+> abs(cor(expr)) >= 0.5

@@ -16,7 +16,7 @@
 
 ## 日程
 
-[[program|program]] 
+[[Program|program]] 
 
 ## UNIX 環境の構築に関する資料
 

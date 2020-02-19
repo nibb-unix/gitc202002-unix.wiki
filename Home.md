@@ -25,6 +25,19 @@ PDF
 * [Mac UNIX環境構築ガイド](https://github.com/nibb-unix/gitc202002-unix/blob/master/documents/terminal.pdf)
 * [Windows UNIX環境構築ガイド](https://github.com/nibb-unix/gitc202002-unix/blob/master/documents/WSL.pdf)
 
+
+## よくある質問
+* [[FAQ|faq]]
+
+## Errata
+* [[Errata|Errata]]
+
+## 演習問題
+* [[Exercise|Exercise]]
+
+## アンケート
+* [受講後、アンケートにご協力ください](https://forms.gle/n61vnJMwiF87KsqU7)
+
 ## Web links
 R
 - [R home](http://cran.r-project.org/)
@@ -45,6 +58,8 @@ R
     - 高速 FASTA/FASTQ 操作ツール
 - [FastQC](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/)
     - シーケンスのクオリティチェックツール
+- [Cutadapt](https://cutadapt.readthedocs.io/en/stable/index.html)
+    - アダプター配列を除去するツール
 
 ## 参考図書
 
@@ -56,17 +71,5 @@ R
     - インストールから実際の解析まで
 - [Rの基礎とプログラミング技法](https://www.maruzen-publishing.co.jp/item/b294191.html)
     - Rプログラミングの基礎からパッケージ作成法まで
-- [次世代シークエンサーＤＲＹ解析教本](https://gakken-mesh.jp/book/detail/9784780909838.html)
-    - Macを使った解析の基本、Mac購入から設定等の情報も
-
-## よくある質問
-* [[FAQ|faq]]
-
-## Errata
-* [[Errata|Errata]]
-
-## 演習問題
-* [[Exercise|Exercise]]
-
-## アンケート
-* [受講後、アンケートにご協力ください](https://forms.gle/n61vnJMwiF87KsqU7)
+- [次世代シークエンサーＤＲＹ解析教本 改訂第2版](https://gakken-mesh.jp/book/detail/9784780909838.html)
+    - Macを使った解析の基本、Mac購入から設定等の情報も 2019年に全面改訂された最新版

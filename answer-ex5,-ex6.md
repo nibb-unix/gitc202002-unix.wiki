@@ -3,22 +3,24 @@
 1. テキストを参照せよ。
 1. 省略
 1. 実⾏結果は以下のようになる。実⾏できない場合、```chmod u+x example4.sh``` として実⾏権を付与すること。
-```
-The number of exons:
-45122 line.tmp
-```
+
+    ```
+    The number of exons:
+    45122 line.tmp
+    ```
 
 
 
 4. 以下に⼀例を挙げる。この例では最後に.tmp ファイルをrm コマンドで消去するようにしている。
-```
-#!/bin/sh
-param=$1
-grep "${param}" human_chr1.gtf > line.tmp
-echo "The number of ${param}s:"
-wc -l line.tmp
-rm line.tmp
-```
+
+    ```
+    #!/bin/sh
+    param=$1
+    grep "${param}" human_chr1.gtf > line.tmp
+    echo "The number of ${param}s:"
+    wc -l line.tmp
+    rm line.tmp
+    ```
 
 ### 復習問題６ UNIX によるテキストファイル処理
 

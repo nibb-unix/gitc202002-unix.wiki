@@ -1,7 +1,7 @@
 ## 復習問題
 * [ex1](https://github.com/nibb-unix/gitc202002-unix/wiki/ex1) -- 復習問題１ UNIX 基本コマンド
 * [ex2](https://github.com/nibb-unix/gitc202002-unix/wiki/ex2) -- 復習問題２ R
-* [ex3](https://github.com/nibb-unix/gitc202002-unix/wiki/ex3) -- 復習問題３ 統計解析入門
+* [ex3](https://github.com/nibb-unix/gitc202002-unix/wiki/ex3) -- 復習問題３ 統計学入門
 * [ex4](https://github.com/nibb-unix/gitc202002-unix/wiki/ex4) -- 復習問題４ NGS 基本データフォーマット
 * [ex5](https://github.com/nibb-unix/gitc202002-unix/wiki/ex5) -- 復習問題５ クオリティコントロールとNGS 基本ツール
 * [ex6](https://github.com/nibb-unix/gitc202002-unix/wiki/ex6) -- 復習問題６ エディタとスクリプト

@@ -25,7 +25,7 @@
             * ```plot(cancer$gene1, cancer$gene2, col=cancer$gender, xlab="gene1", ylab="gene2")```
         * 解2)　モデル式を使った書き方。
             * ```plot(gene2 ~ gene1, cancer, col=gender)```
-        * (参考1)　解1 はattach を使うと以下のように簡潔に書ける。attach は変数名をデータフレームからとる（変数名のサーチパスに加える）ことを指示する。
+        * (参考1)　解1 は ```attach``` を使うと以下のように簡潔に書ける。```attach``` は変数名をデータフレームからとる（変数名のサーチパスに加える）ことを指示する。
             * ```attach(cancer)```
             * ```plot(gene1, gene2, col=gender)```
         * (参考2)　プロットの色を変更したい場合は以下のような書き方がある。

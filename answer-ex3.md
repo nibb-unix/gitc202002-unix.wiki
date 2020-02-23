@@ -20,7 +20,50 @@
 ```
 
 * 問1-2.`dataFrame`、lm関数を使ってstrainを説明変数、valueを応答変数とする線形モデルのあてはめを行い、推定された係数を確認しなさい。
+```R
+> fm1 <- lm(value ~ strain, data=dataFrame)
+> summary(fm1)
+
+Call:
+lm(formula = value ~ strain, data = dataFrame)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-2.0057 -1.0418 -0.7478  1.6775  2.7034 
+
+Coefficients:
+              Estimate Std. Error t value Pr(>|t|)
+(Intercept)      5.358      1.171   4.576  0.00379
+strainstrain1    2.252      1.656   1.360  0.22263
+strainstrain2    4.171      1.656   2.519  0.04536
+
+Residual standard error: 2.028 on 6 degrees of freedom
+Multiple R-squared:  0.5145,	Adjusted R-squared:  0.3526 
+F-statistic: 3.179 on 2 and 6 DF,  p-value: 0.1144
+```
 * 問1-3. 同様にstrainとrepを説明変数とする線形モデルのあてはめを行い、推定された係数を確認しなさい。
+```R
+> summary(fm2)
+
+Call:
+lm(formula = value ~ strain + rep, data = dataFrame)
+
+Residuals:
+       1        2        3        4        5        6        7        8        9 
+ 0.41506  0.05829 -0.47336 -0.06051 -0.54213  0.60263 -0.35456  0.48383 -0.12928 
+
+Coefficients:
+              Estimate Std. Error t value Pr(>|t|)
+(Intercept)     4.6711     0.4467  10.456 0.000473
+strainstrain1   2.2525     0.4894   4.603 0.010011
+strainstrain2   4.1709     0.4894   8.523 0.001040
+rep2            2.9069     0.4894   5.940 0.004029
+rep3           -0.8451     0.4894  -1.727 0.159277
+
+Residual standard error: 0.5994 on 4 degrees of freedom
+Multiple R-squared:  0.9717,	Adjusted R-squared:  0.9435 
+F-statistic: 34.37 on 4 and 4 DF,  p-value: 0.002353
+```
 
 #### 2. t検定における帰無仮説とp値をRを使って確認してみよう。
 以下の実験を考えてみる。

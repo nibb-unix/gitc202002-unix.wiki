@@ -43,6 +43,7 @@ F-statistic: 3.179 on 2 and 6 DF,  p-value: 0.1144
 ```
 * 問1-3. 同様にstrainとrepを説明変数とする線形モデルのあてはめを行い、推定された係数を確認しなさい。
 ```R
+> fm2 <- lm(value ~ strain+rep, data=dataFrame)
 > summary(fm2)
 
 Call:

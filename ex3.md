@@ -35,12 +35,9 @@ dataMatrix    <- simulatedData$dataMatrix
 dataFrame     <- simulatedData$dataFrame
 ```
 
-* 問1-1. lm関数を使ってstrainを説明変数、valueを応答変数とする線形モデルのあてはめを行い、推定された係数を確認しなさい。
-* 問1-2. 同様にstrainとrepを説明変数とする線形モデルのあてはめを行い、推定された係数を確認しなさい。
-
-
-
-
+* 問1-1. 生成されたデータ`dataMatrix`の内容を確認し、barplot関数でstrain、repおよび残差で観察値`observed.value`を構成しているかを確認しなさい。
+* 問1-2.`dataFrame`、lm関数を使ってstrainを説明変数、valueを応答変数とする線形モデルのあてはめを行い、推定された係数を確認しなさい。
+* 問1-3. 同様にstrainとrepを説明変数とする線形モデルのあてはめを行い、推定された係数を確認しなさい。
 
 #### 2. t検定における帰無仮説とp値をRを使って確認してみよう。
 以下の実験を考えてみる。

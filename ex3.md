@@ -20,6 +20,6 @@ generate.null.t.test <- function(N, n){
 nullPvalues <- sapply(1:1000, function(x) generate.null.t.test(200,3))
 ```
 
-問2-1. nullPvaluesのヒストグラムを描き、この帰無仮説のもとのp値の分布を求めなさい。
-問2-2. nullPvaluesのうち、0.05以下の検定はいくつあったか？　length, which等を使って確認しなさい。
-問2-3. このシミュレーションを再度行った際には同様な結果が得られるか？確認しなさい。
+* 問2-1. nullPvaluesのヒストグラムを描き、この帰無仮説のもとのp値の分布を求めなさい。
+* 問2-2. nullPvaluesのうち、0.05以下の検定はいくつあったか？　length, which等を使って確認しなさい。
+* 問2-3. このシミュレーションを再度行った際には同様な結果が得られるか？確認しなさい。

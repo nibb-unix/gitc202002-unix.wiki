@@ -19,5 +19,6 @@
 ### 回答
 * [answer ex1](https://github.com/nibb-unix/gitc202002-unix/wiki/answer-ex1) -- ex1 回答
 * [answer ex2](https://github.com/nibb-unix/gitc202002-unix/wiki/answer-ex2) -- ex2 回答
+* [answer ex2](https://github.com/nibb-unix/gitc202002-unix/wiki/answer-ex3) -- ex3 回答
 * [answer ex4, ex5](https://github.com/nibb-unix/gitc202002-unix/wiki/answer-ex4,-ex5) -- ex4 & ex5 回答
 * [answer ex6, ex7](https://github.com/nibb-unix/gitc202002-unix/wiki/answer-ex6,-ex7) -- ex6 & ex7 回答

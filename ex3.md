@@ -2,7 +2,7 @@
 
 ## 2. t検定における帰無仮説とp値をRを使って確認してみよう。
 
->
+```R
 prep.and.select.samples <- function(N, n){
   replicatePopulation <- rnorm(N, 0, 1)
   sample(replicatePopulation, n)
@@ -14,6 +14,8 @@ generate.null.t.test <- function(N, n){
 }
 
 nullPvalues <- sapply(1:1000, function(x) generate.null.t.test(200,3))
->
+```
+
+
 
 

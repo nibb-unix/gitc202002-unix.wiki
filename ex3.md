@@ -1,4 +1,46 @@
 ### 復習問題３　統計学入門
+### 1. 以下のシミュレートしたデータを使って、線形モデルのあてはめを行ってみる。
+
+```R
+generate.simulated.data <- function(sigma){
+  wtValue         <- 3
+  strain1Value    <- 5
+  strain2Value    <- 7
+  replicate1value <- 2
+  replicate2value <- 5
+  replicate3value <- 1
+  replicateValues <- c(replicate1value, replicate2value, replicate3value)
+  residualValues  <- rnorm(9, 0, sigma)
+  
+  dataMatrix <- cbind(
+    "genotype"=rep(c(wtValue, strain1Value, strain2Value), each=3),
+    "replicate"=rep(replicateValues, 3),
+    "residual"=residualValues
+  )
+  
+  dataMatrix <- cbind(dataMatrix, "observed.value"=rowSums(dataMatrix))
+  
+  dataFrame <- data.frame(
+    cbind("strain"=rep(c("control", "strain1", "strain2"), each=3), 
+          "rep"=rep(1:3, 3), 
+          "value"=dataMatrix[,"observed.value"])
+  )
+  
+  dataFrame$value <- as.numeric(as.vector(dataFrame$value))
+  list("dataMatrix"=dataMatrix, "dataFrame"=dataFrame)
+}
+
+simulatedData <- generate.simulated.data(0.5)
+dataMatrix    <- simulatedData$dataMatrix
+dataFrame     <- simulatedData$dataFrame
+```
+
+* 問1-1. lm関数を使ってstrainを説明変数、valueを応答変数とする線形モデルのあてはめを行い、推定された係数を確認しなさい。
+* 問1-2. 同様にstrainとrepを説明変数とする線形モデルのあてはめを行い、推定された係数を確認しなさい。
+
+
+
+
 
 #### 2. t検定における帰無仮説とp値をRを使って確認してみよう。
 以下の実験を考えてみる。

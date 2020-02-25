@@ -20,7 +20,7 @@
 
 カラー版PDF
 #### 5/16分
-* [ゲノムインフォマティクス・トレーニングコース概要](https://github.com/nibb-unix/gitc201905-unix/blob/master/documents/0_demo.pdf)
+* [ゲノムインフォマティクス・トレーニングコース概要](https://github.com/nibb-unix/gitc202002-unix/blob/master/documents/0_intro.pdf)
 * [UNIX基本コマンド](https://github.com/nibb-unix/gitc202002-unix/blob/master/documents/1_unix.pdf)
 * [R入門](https://github.com/nibb-unix/gitc202002-unix/blob/master/documents/2_R.pdf)
 * [統計学入門](https://github.com/nibb-unix/gitc202002-unix/blob/master/documents/3_statistics.pdf)

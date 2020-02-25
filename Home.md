@@ -19,13 +19,13 @@
 ## 講義資料 
 
 カラー版PDF
-#### 5/16分
+#### 2/27分
 * [ゲノムインフォマティクス・トレーニングコース概要](https://github.com/nibb-unix/gitc202002-unix/blob/master/documents/0_intro.pdf)
 * [UNIX基本コマンド](https://github.com/nibb-unix/gitc202002-unix/blob/master/documents/1_unix.pdf)
 * [R入門](https://github.com/nibb-unix/gitc202002-unix/blob/master/documents/2_R.pdf)
 * [統計学入門](https://github.com/nibb-unix/gitc202002-unix/blob/master/documents/3_statistics.pdf)
 
-#### 5/17分
+#### 2/28分
 * [NGS基本データフォーマット](https://github.com/nibb-unix/gitc202002-unix/blob/master/documents/4_format.pdf)
 * [クオリティコントロールとNGS基本ツール](https://github.com/nibb-unix/gitc202002-unix/blob/master/documents/5_NGS.pdf)
 * [エディタとスクリプト](https://github.com/nibb-unix/gitc202002-unix/blob/master/documents/6_editor.pdf)

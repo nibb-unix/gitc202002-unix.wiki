@@ -19,6 +19,28 @@
 
 [[Program|program]] 
 
+## 講義資料 
+
+カラー版PDF
+#### 5/16分
+* [ゲノムインフォマティクス・トレーニングコース概要](https://github.com/nibb-unix/gitc201905-unix/blob/master/documents/0_demo.pdf)
+* [UNIX基本コマンド](https://github.com/nibb-unix/gitc202002-unix/blob/master/documents/1_unix.pdf)
+* [R入門](https://github.com/nibb-unix/gitc202002-unix/blob/master/documents/2_R.pdf)
+* [統計学入門](https://github.com/nibb-unix/gitc202002-unix/blob/master/documents/3_statistics.pdf)
+
+#### 5/17分
+* [NGS基本データフォーマット](https://github.com/nibb-unix/gitc202002-unix/blob/master/documents/4_format.pdf)
+* [クオリティコントロールとNGS基本ツール](https://github.com/nibb-unix/gitc202002-unix/blob/master/documents/5_NGS.pdf)
+* [エディタとスクリプト](https://github.com/nibb-unix/gitc202002-unix/blob/master/documents/6_editor.pdf)
+* [UNIXによるテキストファイル処理](https://github.com/nibb-unix/gitc202002-unix/blob/master/documents/7_text.pdf)
+* [生物情報解析システムの紹介](https://github.com/nibb-unix/gitc202002-unix/blob/master/documents/8_bias.pdf)
+
+#### 講義資料補足
+* [[qsub　実行例|qsub]]
+
+## 演習問題
+* [[Exercise|Exercise]]
+
 ## UNIX 環境の構築に関する資料
 
 PDF
@@ -32,9 +54,6 @@ PDF
 
 ## Errata
 * [[Errata|Errata]]
-
-## 演習問題
-* [[Exercise|Exercise]]
 
 ## アンケート
 * [受講後、アンケートにご協力ください](https://forms.gle/n61vnJMwiF87KsqU7)

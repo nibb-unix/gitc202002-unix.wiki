@@ -96,7 +96,7 @@ length(which(nullPvalues <= 0.05))
 （もう一歩踏み込んだ場合）上記を繰り返してp値が0.05以下となる頻度を調べてみる。
 
 ```R
-NlowerThan0.05 <- sapply(1:1000, function(x)
+NlowerThan0.05 <- sapply(1:100, function(x)
   length(which(sapply(1:1000, function(x) generate.null.t.test(200,3)) <= 0.05))
 )
 hist(NlowerThan0.05)

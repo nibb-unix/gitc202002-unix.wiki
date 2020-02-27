@@ -13,11 +13,11 @@ MG_urine_1.fastq	MG_urine_2.fastq	MG_urine_3.fastq
 ```
 
 #### cat の使いどころは？
- * cat コマンドで複数のファイルを指定し、出力先をリダイレクト「>」でファイル名にすれば、複数のファイルを結合することができる。```~/data/1_unix/exercise/``` にある「HUMAN」を含む fasta ファイルを結合して human.fasta というファイルを作成する。
+ * cat コマンドで複数のファイルを指定し、出力先をリダイレクト「>」でファイル名にすれば、複数のファイルを結合することができる。```~/data/1_unix/exercise/``` にある「HUMAN」を含む fasta ファイルを結合して all_human.fasta というファイルを作成する。
 
 ```
 cd ~/data/1_unix/exercise
-cat *_HUMAN.fasta > human.fasta
+cat *_HUMAN.fasta > all_human.fasta
 ```
 
 

@@ -3,13 +3,25 @@
 
   * コピーしたいディレクトリ名の最後に「/」をつけると、そのディレクトリ内のファイルがコピーされ、ディレクトリそのものはコピーされない
 
+```
+cd ~/data/1_unix
+mkdir unixtest
+cp -r fastq unixtest
+ls unixtest
+  fastq
+cp -r fastq/ unixtest　　### fastq ディレクトリ内のファイルが unixtest 内にコピーされる
+ls unixtest
+  CFT_mpos_1.fastq	CFT_urine_2.fastq	MG_mpos_3.fastq
+  CFT_mpos_2.fastq	CFT_urine_3.fastq	MG_urine_1.fastq ...
+```
+
 #### ファイル名に任意の文字列を「含まない」ものを指定する
 
   * ```~/data/1_unix/fastq``` 内で、「MG」で始まり「mpos」を含まず、.fastqで終わるファイルのリスト
 
 ```
 ls MG_[!mpos]*.fastq
-MG_urine_1.fastq	MG_urine_2.fastq	MG_urine_3.fastq
+  MG_urine_1.fastq	MG_urine_2.fastq	MG_urine_3.fastq
 ```
 
 #### cat の使いどころは？

@@ -33,7 +33,8 @@
 * [生物情報解析システムの紹介](https://github.com/nibb-unix/gitc202002-unix/blob/master/documents/8_bias.pdf)
 
 #### 講義資料補足
-* [[qsub　実行例|qsub]]
+* [[qsub 実行例|qsub]]
+* [macOSにおけるhomebrewの使い方](https://github.com/nibb-unix/gitc202002-unix/blob/master/documents/brew.pdf)
 
 ## 演習問題
 * [[Exercise|Exercise]]

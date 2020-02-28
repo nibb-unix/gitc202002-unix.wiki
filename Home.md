@@ -79,6 +79,9 @@ R
 - [Cutadapt](https://cutadapt.readthedocs.io/en/stable/index.html)
     - アダプター配列を除去するツール
 
+実践編の予習をしたい方
+- 前回のWebサイト (https://github.com/nibb-gitc/gitc2019may-rnaseq/wiki)
+
 ## 参考図書
 
 自習による発展学習の参考に。

@@ -39,6 +39,10 @@
 ## 演習問題
 * [[Exercise|Exercise]]
 
+#### サンプルデータ
+
+* [サンプルデータ](https://www.nibb.ac.jp/cproom/gitc/gitc202002.html)
+
 ## UNIX 環境の構築に関する資料
 
 PDF

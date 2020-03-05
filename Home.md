@@ -39,7 +39,7 @@
 ## 演習問題
 * [[Exercise|Exercise]]
 
-#### サンプルデータ
+## サンプルデータ
 
 * [サンプルデータ](https://www.nibb.ac.jp/cproom/gitc/gitc202002.html)
 
